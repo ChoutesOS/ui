@@ -8,7 +8,7 @@ pkgdesc='ChoutesOS QML building blocks (org.choutes.ui) and the window blur plug
 arch=('x86_64')
 url='https://github.com/ChoutesOS/ui'
 license=('GPL-3.0-or-later')
-depends=('qt6-base' 'qt6-declarative' 'kconfig' 'kwindowsystem')
+depends=('qt6-base' 'qt6-declarative' 'kconfig' 'kwindowsystem' 'kirigami')
 makedepends=('cmake' 'extra-cmake-modules' 'ninja')
 checkdepends=('qt6-declarative')
 
