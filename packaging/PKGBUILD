@@ -1,0 +1,33 @@
+# Maintainer: ChoutesOS <admin@choutes.com>
+# Builds from this repository's tree.
+
+pkgname=choutes-ui
+pkgver=1.0.0
+pkgrel=1
+pkgdesc='ChoutesOS QML building blocks (org.choutes.ui) and the window blur plugin'
+arch=('x86_64')
+url='https://github.com/ChoutesOS/ui'
+license=('GPL-3.0-or-later')
+depends=('qt6-base' 'qt6-declarative' 'kconfig' 'kwindowsystem')
+makedepends=('cmake' 'extra-cmake-modules' 'ninja')
+checkdepends=('qt6-declarative')
+
+_tree() { realpath "${startdir}/.."; }
+
+build() {
+  cmake -S "$(_tree)" -B build -G Ninja \
+    -DCMAKE_INSTALL_PREFIX=/usr \
+    -DCMAKE_BUILD_TYPE=None \
+    -DBUILD_TESTING=ON
+  cmake --build build
+}
+
+check() {
+  ctest --test-dir build --output-on-failure
+}
+
+package() {
+  DESTDIR="${pkgdir}" cmake --install build
+  install -Dm644 "$(_tree)/LICENSE" "${pkgdir}/usr/share/licenses/${pkgname}/LICENSE"
+  install -Dm644 "$(_tree)/CREDITS.md" "${pkgdir}/usr/share/licenses/${pkgname}/CREDITS.md"
+}
