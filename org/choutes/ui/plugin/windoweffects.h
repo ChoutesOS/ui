@@ -21,7 +21,7 @@ class WindowEffects : public QObject
     // ask for the blur; nothing happens while the window is not see-through
     Q_PROPERTY(bool blurBehind READ blurBehind WRITE setBlurBehind NOTIFY blurBehindChanged)
     // Settings > Personalisation > Colours > Transparency effects
-    // (kdeglobals [Choutes] TransparencyEffects, true when not set)
+    // (kdeglobals [ChoutesOS] TransparencyEffects, true when not set)
     Q_PROPERTY(bool transparencyEffects READ transparencyEffects NOTIFY transparencyEffectsChanged)
     // the compositor can blur (false without compositing, or with the
     // blur effect turned off)

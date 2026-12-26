@@ -10,7 +10,7 @@
 
 namespace
 {
-const QString s_group = QStringLiteral("Choutes");
+const QString s_group = QStringLiteral("ChoutesOS");
 const QString s_key = QStringLiteral("TransparencyEffects");
 }
 
