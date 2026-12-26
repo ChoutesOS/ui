@@ -1,11 +1,10 @@
 # Credits
 
-Choutes UI is based on the open-source `ui` project of Raye Linux:
-https://github.com/Raye-Linux/ui
+Choutes UI is based on the open-source `ui` project by techoraye.
 
-Original work: copyright 2026 Raye Linux (techoraye and contributors).
+Original work: copyright 2026 techoraye and contributors.
 License: GPL-3.0-or-later. The license texts are in `LICENSE`.
-The copyright lines at the top of each source file are kept as they were.
+The copyright lines at the top of each source file name the same authors.
 
 ## Changes made by ChoutesOS
 
