@@ -61,35 +61,35 @@ QtObject {
 
     // --- colours: drawn values (alpha over the surface below) -------
     // <name>Solid is the opaque value the KDE schemes store.
-    readonly property color acrylicTaskbar: night ? "#db131217" : "#dbf5f4f7"
-    readonly property color acrylicTaskbarSolid: night ? "#131217" : "#f5f4f7"
-    readonly property color acrylicTint: night ? "#cc1b1a20" : "#d1fafafb"
-    readonly property color acrylicTintSolid: night ? "#1a191e" : "#f9f9fa"
-    readonly property color bgBase: night ? "#141318" : "#f5f4f7"
+    readonly property color acrylicTaskbar: night ? "#e0000000" : "#dbf5f4f7"
+    readonly property color acrylicTaskbarSolid: night ? "#000000" : "#f5f4f7"
+    readonly property color acrylicTint: night ? "#e6000000" : "#d1fafafb"
+    readonly property color acrylicTintSolid: night ? "#0a0a0a" : "#f9f9fa"
+    readonly property color bgBase: night ? "#000000" : "#f5f4f7"
     readonly property color bgCard: night ? "#0dffffff" : "#d9ffffff"
-    readonly property color bgCardSolid: night ? "#212026" : "#ffffff"
+    readonly property color bgCardSolid: night ? "#141414" : "#ffffff"
     readonly property color bgCardHover: night ? "#14ffffff" : "#f7f7f9"
-    readonly property color bgCardHoverSolid: night ? "#28272d" : "#f7f7f9"
+    readonly property color bgCardHoverSolid: night ? "#1c1c1c" : "#f7f7f9"
     readonly property color bgLayer: night ? "#08ffffff" : "#99ffffff"
-    readonly property color bgLayerSolid: night ? "#1b1a1f" : "#fbfbfc"
-    readonly property color bgQuarternary: night ? "#211f26" : "#ffffff"
-    readonly property color bgSecondary: night ? "#100f13" : "#eeedf1"
+    readonly property color bgLayerSolid: night ? "#0d0d0d" : "#fbfbfc"
+    readonly property color bgQuarternary: night ? "#161616" : "#ffffff"
+    readonly property color bgSecondary: night ? "#000000" : "#eeedf1"
     readonly property color bgSmoke: night ? "#73000000" : "#4c17151c"
-    readonly property color bgSmokeSolid: night ? "#0b0a0d" : "#b2b1b5"
-    readonly property color bgTertiary: night ? "#1a191f" : "#fafafb"
-    readonly property color bgTooltip: night ? "#2a292f" : "#ffffff"
+    readonly property color bgSmokeSolid: night ? "#000000" : "#b2b1b5"
+    readonly property color bgTertiary: night ? "#0f0f0f" : "#fafafb"
+    readonly property color bgTooltip: night ? "#1a1a1a" : "#ffffff"
     readonly property color captionClose: night ? "#e5334f" : "#e5334f"
     readonly property color captionClosePressed: night ? "#c22a44" : "#c22a44"
     readonly property color edgeLit: night ? "#1fffffff" : "#1fffffff"
     readonly property color edgeLitSolid: night ? "#302f34" : "#f6f5f8"
     readonly property color fillControl: night ? "#12ffffff" : "#d9ffffff"
     readonly property color fillControlSolid: night ? "#26252b" : "#fdfdfd"
-    readonly property color fillControlDisabled: night ? "#1c1b20" : "#f2f1f4"
+    readonly property color fillControlDisabled: night ? "#141414" : "#f2f1f4"
     readonly property color fillControlHover: night ? "#1affffff" : "#f7f7f9"
     readonly property color fillControlHoverSolid: night ? "#2c2b31" : "#f7f7f9"
     readonly property color fillControlPressed: night ? "#0affffff" : "#f2f1f4"
     readonly property color fillControlPressedSolid: night ? "#201f25" : "#f2f1f4"
-    readonly property color fillInputActive: night ? "#100f13" : "#ffffff"
+    readonly property color fillInputActive: night ? "#0a0a0a" : "#ffffff"
     readonly property color fillSubtleHover: night ? "#0fffffff" : "#0a17151c"
     readonly property color fillSubtleHoverSolid: night ? "#222126" : "#ecebee"
     readonly property color fillSubtlePressed: night ? "#0affffff" : "#0617151c"
@@ -99,7 +99,7 @@ QtObject {
     readonly property color focusInner: night ? "#b2000000" : "#b2ffffff"
     readonly property color focusInnerSolid: night ? "#060607" : "#fcfcfd"
     readonly property color focusOuter: night ? "#f1f0f4" : "#17151c"
-    readonly property color glow: night ? "#387b3cff" : "#247b3cff"
+    readonly property color glow: night ? "#1f7b3cff" : "#247b3cff"
     readonly property color glowSolid: night ? "#2b1c4b" : "#e4daf8"
     readonly property color linkVisited: night ? "#d3a6ff" : "#8a35c8"
     readonly property color shadow: night ? "#000000" : "#17151c"
@@ -108,7 +108,7 @@ QtObject {
     readonly property color statusInfo: night ? "#8fb8ff" : "#2f5fc9"
     readonly property color statusSuccess: night ? "#5fe0a1" : "#0e7a47"
     readonly property color strokeCard: night ? "#33000000" : "#1217151c"
-    readonly property color strokeCardSolid: night ? "#100f13" : "#e5e4e8"
+    readonly property color strokeCardSolid: night ? "#0a0a0a" : "#e5e4e8"
     readonly property color strokeControl: night ? "#12ffffff" : "#1417151c"
     readonly property color strokeControlSolid: night ? "#2a292f" : "#e1e0e4"
     readonly property color strokeControlBottom: night ? "#0affffff" : "#2917151c"
@@ -378,7 +378,7 @@ QtObject {
     // way, and a hover left so goes the pressed way at half its change.
     function deriveAccent(accent, isNight) {
         accent = Qt.color(accent)
-        const base = Qt.color(isNight ? "#141318" : "#f5f4f7")
+        const base = Qt.color(isNight ? "#000000" : "#f5f4f7")
         const light = Qt.color("#ffffff"), dark = Qt.color("#17151c")
         const want = 4.5
         const onAccent = contrast(light, accent) >= want ? light
