@@ -19,7 +19,8 @@ Window {
     readonly property bool mica: micaEnabled && active && effects.transparencyEffects
                                  && effects.blurAvailable
 
-    color: mica ? Qt.alpha(Tokens.bgBase, Tokens.night ? 0.90 : 0.88) : Tokens.bgBase
+    // Jan 2027: night is 80 % black, so the blurred desktop shows through as rust-glass
+    color: mica ? Qt.alpha(Tokens.bgBase, Tokens.night ? 0.80 : 0.88) : Tokens.bgBase
 
     onActiveChanged: if (active) effects.refresh()
 
